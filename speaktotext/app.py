@@ -91,7 +91,7 @@ class PaginaTranscribir(QWidget):
         lc = QVBoxLayout(cola)
         lc.setContentsMargins(16, 16, 16, 12)
         lc.setSpacing(12)
-        lc.addWidget(TitleLabel("Verbatim"))
+        lc.addWidget(TitleLabel("SpeakToText"))
         lc.addWidget(CaptionLabel("Cada palabra, tal como fue dicha."))
         self.b_add = PrimaryPushButton(FIF.ADD, "Añadir archivos")
         lc.addWidget(self.b_add)
@@ -253,7 +253,7 @@ class Ventana(FluentWindow):
         super().__init__()
         setTheme(Theme.AUTO)
         setThemeColor(ACENTO)
-        self.setWindowTitle("Verbatim · Transcriptor de audio y video")
+        self.setWindowTitle("SpeakToText · Transcriptor de audio y video")
         self.resize(1180, 700)
         self.setMinimumSize(1000, 620)
         self.setAcceptDrops(True)
@@ -443,7 +443,7 @@ class Ventana(FluentWindow):
         pend = [i for i, it in enumerate(self.items)
                 if it["estado"] in ("pendiente", "error", "cancelado")]
         if not pend:
-            self._aviso("info", "Verbatim", "No hay archivos pendientes.")
+            self._aviso("info", "SpeakToText", "No hay archivos pendientes.")
             return
         for i in pend:
             self.items[i].update(estado="pendiente", segs=[], res=None)
@@ -604,7 +604,7 @@ class Ventana(FluentWindow):
 
     def _actual(self):
         if self.sel is None or not self.items[self.sel]["res"]:
-            self._aviso("info", "Verbatim", "Selecciona un archivo ya transcrito.")
+            self._aviso("info", "SpeakToText", "Selecciona un archivo ya transcrito.")
             return None
         it = self.items[self.sel]
         return it, post.aplicar(it["res"], self.p.s_mate.isChecked(),

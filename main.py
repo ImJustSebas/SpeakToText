@@ -1,4 +1,4 @@
-from verbatim.app import main
+from speaktotext.app import main
 
 if __name__ == "__main__":
     main()

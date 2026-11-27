@@ -1,4 +1,4 @@
-# Verbatim
+# SpeakToText
 
 Transcriptor local de audio y video para Windows, basado en Whisper mediante [faster-whisper](https://github.com/SYSTRAN/faster-whisper). El audio se procesa en tu equipo, sin servicios en la nube y sin instalar ffmpeg.
 
@@ -34,7 +34,7 @@ pip install -r requirements.txt
 python main.py
 ```
 
-Si instalaste las dependencias en el Python del sistema, también puedes abrir la aplicación con doble clic en `Verbatim.bat`.
+Si instalaste las dependencias en el Python del sistema, también puedes abrir la aplicación con doble clic en `SpeakToText.bat`.
 
 1. Añade o arrastra archivos de audio o video.
 2. Elige perfil, modelo e idioma.
@@ -47,9 +47,9 @@ Las transcripciones se guardan automáticamente en `Transcripciones/`. La carpet
 
 ```
 ├── main.py              Punto de entrada
-├── Verbatim.bat         Lanzador para Windows
+├── SpeakToText.bat      Lanzador para Windows
 ├── requirements.txt     Dependencias
-└── verbatim/
+└── speaktotext/
     ├── app.py           Interfaz gráfica
     ├── config.py        Persistencia de ajustes
     ├── engine.py        Motor de transcripción
